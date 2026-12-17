@@ -1,0 +1,1 @@
+{"window_minutes":30,"hysteresis_windows":3,"shape_shift_ratio":1.5,"canary_max_share_pct":10,"auto_switch_existing_build":false,"auto_compile_new_regime":false,"require_human_approval":true,"accuracy_guard_pts":0.5,"updated_at":"2026-12-08T10:37:09-0800"}
